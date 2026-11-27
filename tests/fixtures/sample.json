@@ -1,0 +1,33 @@
+{
+  "text": "E hoje eu trabalho especificamente com a parte. Então, oito anos atrás.",
+  "start": 0.09119275639546781,
+  "end": 29.95,
+  "segments": [
+    {
+      "start": 0.09119275639546781,
+      "end": 13.39,
+      "text": "E hoje eu trabalho especificamente com a parte.",
+      "words": [
+        { "word": "E", "start": 0.09119275639546805, "end": 0.4845458284471884, "probability": null },
+        { "word": " hoje ", "start": 0.4845458284471884, "end": 0.8138646794672334, "probability": null },
+        { "word": "eu", "start": 0.8138646794672334, "end": 0.9585653867336168, "probability": null },
+        { "word": "trabalho", "start": 0.9585653867336168, "end": 1.484621983792008, "probability": null },
+        { "word": "especificamente", "start": 1.484621983792008, "end": 2.343947505248801, "probability": null },
+        { "word": "com", "start": 2.343947505248801, "end": 2.47, "probability": null },
+        { "word": "a", "start": 2.47, "end": 2.55, "probability": null },
+        { "word": "parte.", "start": 2.55, "end": 3.0, "probability": null }
+      ]
+    },
+    {
+      "start": 13.5,
+      "end": 15.0,
+      "text": "Então, oito anos atrás.",
+      "words": [
+        { "word": "Então,", "start": 13.5, "end": 13.9, "probability": null },
+        { "word": "oito", "start": 13.9, "end": 14.2, "probability": null },
+        { "word": "anos", "start": 14.3, "end": 14.6, "probability": null },
+        { "word": "atrás.", "start": 14.6, "end": 15.0, "probability": null }
+      ]
+    }
+  ]
+}

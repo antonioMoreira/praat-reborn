@@ -1,0 +1,15 @@
+[workspace]
+authors = ["Antonio Moreira <antonionmoreira@gmail.com>"]
+channels = ["conda-forge"]
+name = "praat-reborn"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+build = "cargo build --release"
+run = "cargo run --release --"
+test = "cargo test"
+bench = "cargo bench --bench peaks"
+lint = "cargo clippy --all-targets"
+
+[dependencies]

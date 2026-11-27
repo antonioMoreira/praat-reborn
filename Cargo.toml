@@ -1,0 +1,49 @@
+[package]
+name = "praat-reborn"
+version = "0.1.0"
+edition = "2024"
+description = "A fast Praat-like editor for reviewing forced-alignment output"
+
+[lib]
+name = "praat_reborn"
+path = "src/lib.rs"
+
+[[bin]]
+name = "praat-reborn"
+path = "src/main.rs"
+
+[dependencies]
+# core
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip", "preserve_order"] }
+thiserror = "2"
+tracing = "0.1"
+hound = "3.5"
+# audio
+cpal = "0.18"
+rtrb = "0.4"
+# app
+anyhow = "1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+iced = { version = "0.14", features = ["canvas", "tokio"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
+
+[dev-dependencies]
+criterion = "0.8"
+
+[[bench]]
+name = "peaks"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+# Keep debug runs smooth: optimize all dependencies, keep our crate fast to compile.
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.dev]
+opt-level = 1
